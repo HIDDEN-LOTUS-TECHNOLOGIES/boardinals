@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boardinals.hiddenlotus.tech/sitemap.xml

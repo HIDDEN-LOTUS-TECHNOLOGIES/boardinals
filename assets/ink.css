@@ -40,3 +40,4 @@ footer{border-top:1px solid var(--line);margin-top:5rem;padding:2rem 0;color:var
 
 .item,button{text-transform:uppercase}
 .grid.live{grid-template-columns:repeat(auto-fill,minmax(18rem,1fr))}.item iframe{width:100%;aspect-ratio:1;border:0;background:#111;display:block}.note{border:1px solid var(--acc);color:var(--acc);padding:.6rem .9rem;display:inline-block;font:700 .8rem var(--mono);letter-spacing:.12em}a.item{display:block}
+footer a{text-decoration:underline}
